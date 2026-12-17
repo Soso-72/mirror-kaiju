@@ -28,7 +28,7 @@ jobs:
           mkdir -p /tmp/keep
           cp -r .github/workflows /tmp/keep/
 
-          git remote add school "https://${SCHOOL_READ_TOKEN}@github.com/EpitechBachelorPromo2028/B-SPE-331-RUN-3-1-kaiju-5.git"
+          git remote add school "https://x-access-token:${SCHOOL_READ_TOKEN}@github.com/EpitechBachelorPromo2028/B-SPE-331-RUN-3-1-kaiju-5.git"
           git -c http.https://github.com/.extraheader= fetch school main
 
           # Remplace tout le contenu par celui de l'école
